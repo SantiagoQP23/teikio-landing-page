@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { ClosingCta } from "@/components/landing/closing-cta";
 import { Features } from "@/components/landing/features";
@@ -23,6 +24,12 @@ export default function Home() {
         >
           Contacto
         </a>
+        <Link
+          href="/testers"
+          className="hidden text-sm text-on-surface-variant hover:text-foreground sm:inline"
+        >
+          Sé tester
+        </Link>
         <Button asChild size="sm">
           <a href={appLink} target="_blank" rel="noopener noreferrer">
             Ir a la app

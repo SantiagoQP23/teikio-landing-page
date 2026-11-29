@@ -6,3 +6,11 @@ export const appLink = process.env.NEXT_PUBLIC_APP_URL || "#";
 export const whatsappDemoLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Hola, quiero solicitar una demo de Teikio")}`;
 
 export const whatsappLink = `https://wa.me/${whatsappNumber}`;
+
+export const testersGroupLink = "https://groups.google.com/g/teikio-testing";
+
+export const playTestingLink =
+  "https://play.google.com/apps/testing/com.teikio.app";
+
+export const playStoreLink =
+  "https://play.google.com/store/apps/details?id=com.teikio.app";

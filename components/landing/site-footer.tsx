@@ -9,6 +9,9 @@ export function SiteFooter() {
       <div className="mx-auto flex max-w-5xl flex-col gap-3 border-t border-divider pt-6 text-sm text-muted-text sm:flex-row sm:items-center sm:justify-between">
         <p>© {currentYear} Teikio</p>
         <div className="flex gap-5">
+          <Link href="/testers" className="hover:text-foreground">
+            Sé tester
+          </Link>
           <Link href="/privacy" className="hover:text-foreground">
             Política de privacidad
           </Link>
